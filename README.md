@@ -36,12 +36,17 @@ them at ingestion, which is what makes the country view possible.
 
 ## Screenshots
 
-| File | What it shows |
-|---|---|
-| `screenshots/01-discover-flow-logs.png` | Discover with the flow fields selected and the saved **Flow Logs** search |
-| `screenshots/02-pie-destination-ports.png` | Pie chart of destination ports, 445 (SMB) on top |
-| `screenshots/03-area-countries-over-time.png` | Area chart of traffic by source country over time |
-| `screenshots/04-dashboard.png` | The three-panel dashboard: pie, area chart and log table |
+### Discover: the flow logs and the fields that matter
+![Discover with the flow fields selected](<screenshots01-discover-flow-logs.png>)
+
+### Destination ports, 445 (SMB) on top
+![Pie chart of destination ports](<screenshots02-pie-destination ports.png>)
+
+### Traffic by source country over time
+![Area chart of traffic by source country](<screenshots 03-area-countries-over-time.png>)
+
+### One dashboard: both charts plus the raw log table
+![The three-panel dashboard](<screenshots 04-dashboard.png>)
 
 ## What I learned
 
